@@ -66,7 +66,7 @@
                     </div>
                     <div class="project-media">
                         <div class="video-embed">
-                            <iframe src="https://www.youtube.com/embed/${p.video_id}" title="${pick(p, "title")}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <iframe src="https://www.youtube.com/embed/${p.video_id}" title="${pick(p, "title")}" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>`;
@@ -150,7 +150,10 @@
         setText("section-contact", "Contact");
         const emailEl = document.getElementById("email-display");
         if (emailEl) {
-            emailEl.innerHTML = d.contact.emails.join("<br>");
+            // Emails are stored split (user / domain) so data.json never contains a full address.
+            emailEl.innerHTML = d.contact.emails
+                .map(e => e.user + "&#64;" + e.domain)
+                .join("<br>");
         }
         const linksHtml = d.contact.links.map(l => {
             const url = l["url_" + lang] ?? l.url;

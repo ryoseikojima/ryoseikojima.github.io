@@ -280,8 +280,8 @@
   ],
   "contact": {
     "emails": [
-      "ryosei.kojima@digitalnature.slis.tsukuba.ac.jp",
-      "kojima.8721@gmail.com"
+      { "user": "ryosei.kojima", "domain": "digitalnature.slis.tsukuba.ac.jp" },
+      { "user": "kojima.8721", "domain": "gmail.com" }
     ],
     "links": [
       {

@@ -645,10 +645,13 @@ function renderContact() {
     g1.innerHTML = "<h3>Emails</h3>";
     g1.appendChild(listEditor(data.contact.emails,
         (item, i, inner) => {
-            const f = field("Email", item, v => data.contact.emails[i] = v);
-            inner.appendChild(f);
+            // Stored split so data.json (publicly served) never holds a full address.
+            inner.appendChild(row(
+                field("User (before @)", item.user, v => item.user = v),
+                field("Domain (after @)", item.domain, v => item.domain = v),
+            ));
         },
-        () => ""
+        () => ({ user: "", domain: "" })
     ));
     el.appendChild(g1);
 

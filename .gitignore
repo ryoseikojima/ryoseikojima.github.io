@@ -1,0 +1,11 @@
+.DS_Store
+
+# Source materials for Claude (not published)
+researchmap/
+inbox/
+
+# Original high-res photo (site uses profile.jpg)
+images/profile.png
+
+# Claude working notes (mentions unpublished research; repo is public)
+CLAUDE.md
