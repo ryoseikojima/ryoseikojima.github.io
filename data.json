@@ -106,8 +106,18 @@
     ],
     "domestic": [
       {
+        "authors_ja": "Chihiro Urairi, Akane Matsumoto, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
+        "authors_en": "Chihiro Urairi, Akane Matsumoto, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
+        "title_ja": "\"Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.\"",
+        "title_en": "\"Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.\"",
+        "venue_ja": "第13回生物音響学会年次研究発表会、福島大学、2026年10月.",
+        "venue_en": "13th Annual Meeting of the Society for Bioacoustics, Fukushima University, Oct 2026.",
+        "doi": null,
+        "url": null
+      },
+      {
         "authors_ja": "浦入千宗、星貴之、**小嶋凌勢**、伏見龍樹、落合陽一.",
-        "authors_en": "Chikane Urairi, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
+        "authors_en": "Chihiro Urairi, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
         "title_ja": "「コナジラミ類防除ロボットの実用化に向けた空気渦輪による害虫の離脱促進効果の検討」",
         "title_en": "\"Investigation of Pest Detachment Effects by Air Vortex Rings for Practical Whitefly Control Robots.\"",
         "venue_ja": "第69回日本応用動物昆虫学会大会、幕張メッセ国際会議場、2026年3月.",
@@ -203,6 +213,11 @@
       }
     ],
     "ra": [
+      {
+        "date": "2026–",
+        "content_ja": "<strong>筑波大学 図書館情報メディア系 RA</strong>（2026年8月〜）：交通誘導ロボットの要件整理および初期実装検証（株式会社Photosynthとの共同研究）",
+        "content_en": "<strong>University of Tsukuba, Faculty of Library, Information and Media Science RA</strong> (Aug 2026–): Requirements analysis and initial implementation of a traffic guidance robot (joint research with Photosynth Inc.)"
+      },
       {
         "date": "2024–2025",
         "content_ja": "<strong>ピクシーダストテクノロジーズ(株)との特別共同研究事業「デジタルネイチャー推進戦略研究基盤」RA</strong>（2024年12月〜2025年2月）",
