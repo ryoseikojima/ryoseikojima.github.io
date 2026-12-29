@@ -10,8 +10,8 @@
     "tagline_en": "Non-contact Haptic Display Using Air Vortex Rings",
     "image": "images/profile.jpg"
   },
-  "about_ja": "空気渦輪を用いた非接触触覚提示システムの研究開発を5年以上にわたり主導し、James Dyson Award 国内最優秀賞をはじめ複数の受賞歴を有する。HIFU（高密度集束超音波）によるアクリル板エンボス加工の原理解明に向けた実験系設計・実験遂行を担当し、共著論文がACM CHI 2024に採択された。",
-  "about_en": "5+ years of R&D experience leading award-winning air-vortex systems for accessibility and contributing to HIFU-based tactile interfaces. End-to-end engineering expertise from theoretical design to practical implementation, with societal impact in accessibility and HCI. Co-authored paper on HIFU Embossment of Acrylic Sheets accepted at ACM CHI 2024.",
+  "about_ja": "空気渦輪を用いた非接触触覚提示システムの研究開発を5年以上にわたり主導し、James Dyson Award 国内最優秀賞をはじめ複数の受賞歴を有する。近年はHCI応用に向けた合成ジェットの静音化に取り組み、成果をIEEE Accessに発表した。HIFU（高密度集束超音波）によるアクリル板エンボス加工の原理解明に向けた実験系設計・実験遂行を担当し、共著論文がACM CHI 2024に採択された。",
+  "about_en": "5+ years of R&D experience leading award-winning air-vortex systems for accessibility and contributing to HIFU-based tactile interfaces. Recently published work on noise-reduced synthetic jets for HCI applications in IEEE Access. End-to-end engineering expertise from theoretical design to practical implementation, with societal impact in accessibility and HCI. Co-authored paper on HIFU Embossment of Acrylic Sheets accepted at ACM CHI 2024.",
   "education": [
     {
       "date_ja": "2023年4月 – 現在",
@@ -34,6 +34,16 @@
   ],
   "research_projects": [
     {
+      "title_ja": "HCI応用に向けた合成ジェットの静音化",
+      "title_en": "Noise-Reduced Synthetic Jets for HCI Applications",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3757147",
+      "meta_ja": "2024年6月 – 現在 ｜ IEEE Access 2026 掲載",
+      "meta_en": "Jun 2024 – Present | IEEE Access 2026",
+      "description_ja": "触覚提示・嗅覚ディスプレイ・キネティックアートなどで使われる気流による遠隔力提示に向け、小型で指向性の高い合成ジェットの課題である騒音の低減に取り組んだ。オリフィス径・駆動周波数・駆動振幅を変えた2,100通りの構成を網羅的に探索し、大口径設計により低ストローク比領域（SR < 4）でも知覚可能な気流を生成できることを示した。デバイスから150 mmで3.09 m/s・34.6 dBAなど、35/45/55 dBAの騒音制約ごとに設計点を特定し、16名のユーザスタディで3条件すべてが知覚可能であることを確認した。",
+      "description_en": "Addressed the acoustic noise that limits synthetic jets, which are compact and directional, in airflow-based remote force applications such as haptic presentation, olfactory displays, and kinetic art. Systematically explored 2,100 device configurations varying orifice diameter, drive frequency, and drive amplitude, and showed that large-aperture designs generate perceptible airflow even in low stroke ratio regimes (SR < 4). Identified design points under 35/45/55 dBA noise constraints, such as 3.09 m/s at 150 mm at 34.6 dBA, and confirmed in a 16-participant user study that all three were perceptible.",
+      "video_id": "dYk9I0bAbh8"
+    },
+    {
       "title_ja": "HIFUによるアクリル板エンボス加工",
       "title_en": "HIFU Embossment of Acrylic Sheets",
       "url": "https://digitalnature.slis.tsukuba.ac.jp/2023/08/ultrasonic-embossment-of-acrylic-sheets-with-transparency-control/",
@@ -47,8 +57,8 @@
       "title_ja": "Air Talk-Starter：ろう・難聴者のための空気渦輪触覚通知",
       "title_en": "Air Talk-Starter: Air Vortex Haptic Notification for DHH Users",
       "url": "https://digitalnature.slis.tsukuba.ac.jp/2022/07/air-talk-starter/",
-      "meta_ja": "2021年4月 – 2023年5月 ｜ James Dyson Award 国内最優秀賞",
-      "meta_en": "Apr 2021 – May 2023 | James Dyson Award Japan National Winner",
+      "meta_ja": "2021年4月 – 2023年5月 ｜ James Dyson Award 国内最優秀賞<br>芸術科学会論文誌 2026 掲載",
+      "meta_en": "Apr 2021 – May 2023 | James Dyson Award Japan National Winner<br>J. Society for Art and Science 2026",
       "description_ja": "ろう・難聴者が話しかけられた瞬間に気づけないという課題に対し、空気渦輪を用いて頭部に非接触で触覚刺激を提示するシステムを開発した。空気渦輪生成理論の検討からプロトタイピング、制御アルゴリズム開発、ユーザスタディまでの全工程を管理し、1〜2 mの距離で90%以上の感知精度を達成した。",
       "description_en": "Addressed the issue that Deaf/hard-of-hearing (DHH) individuals often miss the moment someone starts speaking to them, by creating a non-contact, air-vortex-based system that delivers a gentle tactile cue on the user's head. Managed all project phases from air-vortex generation theory to prototyping, control algorithm development, and user studies, achieving >90% directional accuracy at 1–2 m.",
       "video_id": "Aif3v1m-30Y"
@@ -56,6 +66,25 @@
   ],
   "publications": {
     "first_author": [
+      {
+        "authors_ja": "**Ryosei Kojima**†, Akihisa Shitara†, Tatsuki Fushimi, Ryogo Niwa, Atsushi Shinoda, Ryo Iijima, Kengo Tanaka, Sayan Sarcar, Yoichi Ochiai.",
+        "authors_en": "**Ryosei Kojima**†, Akihisa Shitara†, Tatsuki Fushimi, Ryogo Niwa, Atsushi Shinoda, Ryo Iijima, Kengo Tanaka, Sayan Sarcar, Yoichi Ochiai.",
+        "title_ja": "空気渦輪による非接触触覚通知の提示",
+        "title_en": "Sending Haptic-Induced Tactile Alarm by Ring-Shaped Air Vortex.",
+        "venue_ja": "<em>芸術科学会論文誌</em>, Vol. 25, No. 5, pp. 22:1–22:20, 2026.（査読あり、†共同第一著者）",
+        "venue_en": "<em>The Journal of the Society for Art and Science</em>, Vol. 25, No. 5, pp. 22:1–22:20, 2026. (peer-reviewed; † equal contribution)",
+        "doi": null,
+        "url": "https://www.art-science.org/journal/v25n5/v25n5-22/artsci-v25n5-22.pdf"
+      },
+      {
+        "authors_ja": "**Ryosei Kojima**, Tatsuki Fushimi, Takumi Yokoyama, Akiko Kaneko, Yoichi Ochiai.",
+        "authors_en": "**Ryosei Kojima**, Tatsuki Fushimi, Takumi Yokoyama, Akiko Kaneko, Yoichi Ochiai.",
+        "title": "Design and Evaluation of Noise-Reduced Synthetic Jets for HCI Applications.",
+        "venue_ja": "<em>IEEE Access</em>, vol. 14, pp. 197154–197173, 2026.（査読あり、オープンアクセス）",
+        "venue_en": "<em>IEEE Access</em>, vol. 14, pp. 197154–197173, 2026. (peer-reviewed, open access)",
+        "doi": "10.1109/ACCESS.2026.3757147",
+        "url": null
+      },
       {
         "authors_ja": "**Ryosei Kojima**, Akihisa Shitara, Tatsuki Fushimi, Ryogo Niwa, Atushi Shinoda, Ryo Iijima, Kengo Tanaka, Sayan Sarcar, Yoichi Ochiai.",
         "authors_en": "**Ryosei Kojima**, Akihisa Shitara, Tatsuki Fushimi, Ryogo Niwa, Atushi Shinoda, Ryo Iijima, Kengo Tanaka, Sayan Sarcar, Yoichi Ochiai.",
@@ -108,8 +137,8 @@
       {
         "authors_ja": "Chihiro Urairi, Akane Matsumoto, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
         "authors_en": "Chihiro Urairi, Akane Matsumoto, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
-        "title_ja": "\"Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.\"",
-        "title_en": "\"Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.\"",
+        "title_ja": "Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.",
+        "title_en": "Development of a Device to Detach Whitefly Using an Air Cannon Driven by Five Acoustic Speakers.",
         "venue_ja": "第13回生物音響学会年次研究発表会、福島大学、2026年10月.",
         "venue_en": "13th Annual Meeting of the Society for Bioacoustics, Fukushima University, Oct 2026.",
         "doi": null,
@@ -118,8 +147,8 @@
       {
         "authors_ja": "浦入千宗、星貴之、**小嶋凌勢**、伏見龍樹、落合陽一.",
         "authors_en": "Chihiro Urairi, Takayuki Hoshi, **Ryosei Kojima**, Tatsuki Fushimi, Yoichi Ochiai.",
-        "title_ja": "「コナジラミ類防除ロボットの実用化に向けた空気渦輪による害虫の離脱促進効果の検討」",
-        "title_en": "\"Investigation of Pest Detachment Effects by Air Vortex Rings for Practical Whitefly Control Robots.\"",
+        "title_ja": "コナジラミ類防除ロボットの実用化に向けた空気渦輪による害虫の離脱促進効果の検討",
+        "title_en": "Investigation of Pest Detachment Effects by Air Vortex Rings for Practical Whitefly Control Robots.",
         "venue_ja": "第69回日本応用動物昆虫学会大会、幕張メッセ国際会議場、2026年3月.",
         "venue_en": "69th Annual Meeting of the Japanese Society of Applied Entomology and Zoology, Makuhari Messe, Mar 2026.",
         "doi": null,

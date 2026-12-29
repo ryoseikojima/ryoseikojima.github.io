@@ -84,7 +84,9 @@
         const urlHtml = p.url && !p.doi
             ? ` <a href="${p.url}" target="_blank">Link</a>`
             : "";
-        const titleStr = title ? `"${title}" ` : "";
+        // Titles are stored without quotes; Japanese titles get 「」, others "".
+        const isJa = /[\u3040-\u30ff\u4e00-\u9fff]/.test(title);
+        const titleStr = !title ? "" : isJa ? `「${title}」 ` : `"${title}" `;
         return `<li>${authors} ${titleStr}${venue}${doiHtml}${urlHtml}</li>`;
     }
 
